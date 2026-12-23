@@ -31,4 +31,7 @@
  document.addEventListener('click',e=>{const link=e.target.closest('.addon-shot-grid a');if(link){e.preventDefault();e.stopPropagation();openBox(link);}});
  box.querySelector('.addon-lightbox-close').addEventListener('click',closeBox);box.querySelector('.addon-lightbox-prev').addEventListener('click',()=>move(-1));box.querySelector('.addon-lightbox-next').addEventListener('click',()=>move(1));box.addEventListener('click',e=>{if(e.target===box)closeBox();});
  document.addEventListener('keydown',e=>{if(!box.classList.contains('open'))return;if(e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();closeBox();}else if(e.key==='ArrowLeft'){e.preventDefault();move(-1);}else if(e.key==='ArrowRight'){e.preventDefault();move(1);}},true);
+ let touchStart=null;
+ box.addEventListener('touchstart',e=>{if(!box.classList.contains('open')||!e.changedTouches.length)return;const t=e.changedTouches[0];touchStart={x:t.clientX,y:t.clientY};},{passive:true});
+ box.addEventListener('touchend',e=>{if(!touchStart||!box.classList.contains('open')||!e.changedTouches.length)return;const t=e.changedTouches[0],dx=t.clientX-touchStart.x,dy=t.clientY-touchStart.y;touchStart=null;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.25)move(dx<0?1:-1);},{passive:true});
 })();

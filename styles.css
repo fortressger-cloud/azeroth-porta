@@ -676,3 +676,86 @@ body.lightbox-open{overflow:hidden}
 #addons .catalog-sources a:hover{color:#fff;text-decoration:underline;}
 #addons .catalog-sources span{color:#b8cddd;}
 @media(max-width:650px){#addons .catalog-sources{font-size:12px;padding:12px;gap:6px 10px;}}
+/* Azeroth Portal mobile refinement — additive overrides only; desktop styles remain unchanged. */
+@media (max-width: 650px) {
+  html, body { width:100%; overflow-x:hidden; }
+  .site-header { height:64px; padding:0 16px; }
+  .brand { gap:9px; letter-spacing:1.5px; }
+  .brand-mark { width:32px; height:32px; font-size:18px; }
+  .brand b { font-size:15px; }
+  .brand small { font-size:8px; letter-spacing:3px; }
+  .menu-toggle { width:42px; height:42px; display:grid; place-items:center; font-size:25px; }
+  .main-nav { top:63px; left:10px; right:10px; padding:8px 16px; border:1px solid rgba(105,185,239,.3); border-radius:8px; box-shadow:0 16px 35px rgba(0,0,0,.45); }
+  .main-nav a { min-height:46px; display:flex; align-items:center; font-size:14px; }
+  .wrap, .hero-content, .hero-bottom { width:calc(100% - 32px); }
+  #addons.section { padding-top:42px; padding-bottom:44px; }
+  #addons .section-heading { display:flex; flex-direction:column; align-items:flex-start; gap:12px; margin-bottom:20px; }
+  #addons .section-heading h2 { font-size:clamp(27px,7vw,34px)!important; line-height:1.18; }
+  #addons .section-heading > .text-link { margin:0; white-space:normal; }
+  #addons .toolbar { gap:14px; margin-bottom:18px; }
+  #addons .searchbox { min-height:48px; padding:0 13px; }
+  #addons .filters { width:calc(100vw - 32px); max-width:100%; padding:2px 0 8px; overflow-x:auto; overflow-y:hidden; flex-wrap:nowrap; scrollbar-width:thin; -webkit-overflow-scrolling:touch; }
+  #addons .filter { min-height:40px; flex:0 0 auto; padding:9px 13px; }
+  #addon-grid { grid-template-columns:minmax(0,1fr)!important; gap:16px; scroll-margin-top:78px; }
+  #addon-grid .addon-card { width:100%; min-width:0; min-height:0; }
+  #addon-grid .addon-card .addon-card-artwork { height:auto; min-height:0; flex:0 0 auto; aspect-ratio:16/9; }
+  #addon-grid .addon-card .card-body { padding:15px!important; }
+  #addon-grid .addon-card .card-body h3 { font-size:21px!important; }
+  #addon-grid .addon-card .card-body p { font-size:15px!important; line-height:1.55!important; }
+  #addon-grid .addon-card .card-foot { flex-wrap:wrap; align-items:flex-start; font-size:13px!important; }
+  #addon-grid .addon-card .card-foot a { min-height:36px; display:inline-flex; align-items:center; }
+  #addons .catalog-pagination { flex-wrap:wrap; }
+  #addons .catalog-sources { display:flex; flex-direction:column; align-items:flex-start; gap:7px; margin-top:26px; padding:13px; }
+  .addon-modal { align-items:stretch; justify-content:stretch; padding:0; }
+  .addon-modal-backdrop { background:rgba(1,7,14,.9); }
+  .addon-modal-panel { width:100%; max-width:none; height:100%; max-height:100dvh; overflow-y:auto; overscroll-behavior:contain; padding:68px 17px calc(24px + env(safe-area-inset-bottom)); border:0; border-radius:0; }
+  .addon-modal-close { position:fixed; z-index:2; top:calc(10px + env(safe-area-inset-top)); right:12px; width:42px; height:42px; }
+  .addon-modal-heading { display:block; padding-right:34px; }
+  .addon-modal-heading h2 { font-size:clamp(25px,7vw,31px)!important; overflow-wrap:anywhere; }
+  .addon-modal-tabs { display:flex; gap:7px; overflow-x:auto; flex-wrap:nowrap; padding:5px 0 10px; -webkit-overflow-scrolling:touch; }
+  .addon-modal-tabs button { flex:0 0 auto; min-height:40px; padding:8px 12px; }
+  .addon-feature-grid { grid-template-columns:1fr!important; }
+  .addon-shot-grid { grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:9px; }
+  .addon-download-card { flex-wrap:wrap; }
+  .addon-download-button { min-height:42px; }
+  .addon-lightbox { padding:calc(58px + env(safe-area-inset-top)) 8px calc(78px + env(safe-area-inset-bottom)); }
+  .addon-lightbox-figure { width:100%; max-width:100%; max-height:100%; padding:0!important; }
+  .addon-lightbox-image { width:auto; max-width:100%; max-height:calc(100dvh - 220px); object-fit:contain; }
+  .addon-lightbox-caption { max-width:100%; padding:10px 8px!important; font-size:14px!important; line-height:1.45; }
+  .addon-lightbox-close { top:calc(10px + env(safe-area-inset-top)); right:10px; }
+  .addon-lightbox-prev,.addon-lightbox-next { bottom:calc(12px + env(safe-area-inset-bottom)); top:auto; width:46px; height:46px; }
+  .addon-lightbox-count { top:calc(20px + env(safe-area-inset-top)); bottom:auto; }
+}
+@media (min-width: 391px) and (max-width: 650px) {
+  #addon-grid .addon-card .card-body { padding:17px!important; }
+}
+@media (max-width: 390px) {
+  .wrap, .hero-content, .hero-bottom { width:calc(100% - 28px); }
+  #addon-grid { gap:13px; }
+  #addon-grid .addon-card .addon-card-artwork { aspect-ratio:16/9; }
+  #addon-grid .addon-card .card-body h3 { font-size:19px!important; }
+  #addon-grid .addon-card .card-body p { font-size:14px!important; }
+  .addon-modal-panel { padding-left:14px; padding-right:14px; }
+  .addon-shot-grid { grid-template-columns:1fr!important; }
+}
+@media (min-width: 651px) and (max-width: 900px) {
+  #addon-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .addon-modal-panel { width:min(94vw,900px); padding:28px 26px 22px; }
+}
+@media (hover:none) {
+  #addon-grid .addon-card:hover { transform:none; }
+  #addon-grid .addon-card:hover .addon-card-cover { transform:none; filter:none; }
+}
+/* Mobile background stability: avoid visual-viewport jumps while scrolling. */
+@media (max-width: 650px) {
+  .page-backdrop {
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 100vh;
+    height: 100lvh;
+    min-height: 100lvh;
+    transform: translate3d(0, 0, 0);
+    -webkit-transform: translate3d(0, 0, 0);
+    background-position: 57% center;
+  }
+}
