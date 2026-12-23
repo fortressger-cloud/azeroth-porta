@@ -614,3 +614,65 @@ body.lightbox-open{overflow:hidden}
 @media(max-width:900px){#addon-grid .addon-card{min-height:370px;}#addon-grid .addon-card .addon-card-artwork{height:170px;min-height:170px;flex-basis:170px;}}
 @media(max-width:650px){#addon-grid .addon-card{min-height:340px;}#addon-grid .addon-card .addon-card-artwork{height:150px;min-height:150px;flex-basis:150px;}#addon-grid .addon-card .card-body{padding:13px!important;}#addon-grid .addon-card .card-body h3{font-size:18px!important;}#addon-grid .addon-card .card-body p{font-size:13px!important;}}
 @media(prefers-reduced-motion:reduce){#addon-grid .addon-card .addon-card-cover,#addon-grid .addon-card:hover .addon-card-cover{transition:none;transform:none;}}
+
+/* Card typography +2px: titles, descriptions, tags and footer links. */
+#addon-grid .addon-card .card-tags span{font-size:13px!important;}
+#addon-grid .addon-card .card-body h3{font-size:23px!important;}
+#addon-grid .addon-card .card-body p{font-size:16px!important;line-height:1.55!important;}
+#addon-grid .addon-card .card-foot{font-size:14px!important;}
+#addon-grid .addon-card .card-foot a{font-size:14px!important;}
+#addon-grid .addon-card .addon-card-name{font-size:clamp(20px,1.9vw,25px)!important;}
+@media(max-width:650px){
+  #addon-grid .addon-card .card-tags span{font-size:13px!important;}
+  #addon-grid .addon-card .card-body h3{font-size:20px!important;}
+  #addon-grid .addon-card .card-body p{font-size:15px!important;line-height:1.5!important;}
+  #addon-grid .addon-card .card-foot,
+  #addon-grid .addon-card .card-foot a{font-size:14px!important;}
+  #addon-grid .addon-card .addon-card-name{font-size:19px!important;}
+}
+/* Addon modal typography +2px: applies only inside the opened addon window. */
+.addon-modal-kicker,.addon-modal-version{font-size:12px!important;}
+.addon-modal-heading h2{font-size:clamp(30px,5vw,44px)!important;}
+.addon-modal-heading p{font-size:16px!important;line-height:1.65!important;}
+.addon-modal-tabs button{font-size:13px!important;}
+.addon-modal-lead{font-size:17px!important;line-height:1.8!important;}
+.addon-feature-grid b{font-size:18px!important;}
+.addon-feature-grid span,.addon-info-line span{font-size:16px!important;line-height:1.7!important;}
+.addon-info-line b{font-size:14px!important;}
+.addon-shot-grid a{font-size:13px!important;line-height:1.6!important;}
+.addon-modal-note{font-size:13px!important;line-height:1.75!important;}
+.addon-steps b{font-size:16px!important;}
+.addon-steps span{font-size:14px!important;line-height:1.8!important;}
+.addon-tip b{font-size:15px!important;}
+.addon-tip span{font-size:14px!important;line-height:1.75!important;}
+.addon-download-card b{font-size:16px!important;}
+.addon-download-card span{font-size:13px!important;line-height:1.6!important;}
+.addon-download-button{font-size:13px!important;}
+.addon-modal-footer{font-size:11px!important;}
+@media(max-width:650px){
+ .addon-modal-kicker,.addon-modal-version{font-size:11px!important;}
+ .addon-modal-heading h2{font-size:30px!important;}
+ .addon-modal-heading p{font-size:15px!important;}
+ .addon-modal-tabs button{font-size:12px!important;}
+ .addon-modal-lead{font-size:16px!important;}
+ .addon-feature-grid b{font-size:17px!important;}
+ .addon-feature-grid span,.addon-info-line span{font-size:15px!important;}
+ .addon-info-line b{font-size:14px!important;}
+ .addon-shot-grid a{font-size:12px!important;}
+ .addon-modal-note{font-size:12px!important;}
+ .addon-steps b{font-size:15px!important;}
+ .addon-steps span,.addon-tip span{font-size:13px!important;}
+ .addon-tip b{font-size:14px!important;}
+ .addon-download-card b{font-size:15px!important;}
+ .addon-download-card span{font-size:12px!important;}
+ .addon-download-button{font-size:12px!important;}
+ .addon-modal-footer{font-size:9px!important;}
+}
+
+ /* Compact source note at the end of the addon catalog. */
+#addons .catalog-sources{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:34px auto 4px;padding:15px 18px;border:1px solid rgba(133,211,247,.25);border-radius:7px;background:rgba(7,25,42,.48);color:#c6dced;font-size:13px;line-height:1.6;}
+#addons .catalog-sources b{color:#eaf7ff;font-size:14px;letter-spacing:.4px;}
+#addons .catalog-sources a{color:#a8e1ff;text-decoration:none;}
+#addons .catalog-sources a:hover{color:#fff;text-decoration:underline;}
+#addons .catalog-sources span{color:#b8cddd;}
+@media(max-width:650px){#addons .catalog-sources{font-size:12px;padding:12px;gap:6px 10px;}}
